@@ -21,7 +21,7 @@ In order for this website to work properly, you need to run it locally. Follow t
      database=****
      ```
 
-     Replace `****` with your user data, and save the file.
+     Replace `****` with your user data, and save the file. Git ignores it, so it stays on your computer.
 
 2. **Install PHP Software:**
    - Install software that will run the PHP code. We propose using **WAMP** or **XAMPP**.
@@ -50,7 +50,13 @@ In order for this website to work properly, you need to run it locally. Follow t
      pip install -r requirements.txt
      ```
 
-   - After it finishes, run this command:
+   - After it finishes, set your [Forvo API](https://api.forvo.com/) key in the same terminal (PowerShell). The app needs it to get pronunciations:
+
+     ```powershell
+     $env:FORVO_API_KEY = "****"
+     ```
+
+   - Then run this command:
 
      ```bash
      flask run
