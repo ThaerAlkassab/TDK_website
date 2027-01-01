@@ -45,7 +45,7 @@ def extract_language_code(option):
 
 # Function to fetch pronunciations from Forvo API
 def get_pronunciations(word, language='en', sex='m', limit=1, group_in_languages=None):
-    url = 'https://apifree.forvo.com/key/09a059a0f3086d3ab04454f0dc199531/format/json/action/word-pronunciations/word/'
+    url = f'https://apifree.forvo.com/key/{os.environ["FORVO_API_KEY"]}/format/json/action/word-pronunciations/word/'
     params = {
         'word': word,
         'language': language,
